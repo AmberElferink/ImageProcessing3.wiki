@@ -1,0 +1,1 @@
+This project features a hand tracking system, which can be used for operating a table with a beamer projection on top. It is specifically made for this application.
